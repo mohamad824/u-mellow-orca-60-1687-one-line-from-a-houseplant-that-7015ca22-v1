@@ -4,4 +4,16 @@
 
 # The Resilient One
 
-One line from a houseplant that has given up.
+A houseplant that has quietly given up gets one line to say so. Watered
+twice in March, parked behind the TV since June, it files its resignation
+in 160 characters or fewer. The script builds the line from the plant's
+seasonal diary, vets it against the limit, and writes it to
+`/output/entry.txt`.
+
+## Run
+
+```sh
+python3 main.py
+```
+
+The plant's line is written to `/output/entry.txt` and printed.
